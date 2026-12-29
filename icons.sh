@@ -12,6 +12,7 @@ sources=(
   "tidy $raw/gustaferiksson/tidy/$set_dir/icon_256x256@2x.png"
   "tape $raw/gustaferiksson/tape/$set_dir/icon_256x256@2x.png"
   "haptic $raw/gustaferiksson/haptic/main/docs/images/icon.png"
+  "fleet $raw/gustaferiksson/fleet/main/docs/images/icon.png"
   "tine $raw/tinecli/tine/main/icon/tine.svg"
 )
 
